@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Its_highly_recommend",
+ "loc_en": "Its highly recommend not to create more than 50 states (including substates). All states should be clear and short described.",
+ "loc_kz": "50-ден астам статус (оның ішінде ішкі статус) жасамау ұсынылады. Барлығы нақты және қысқаша сипатталуы керек.",
+ "loc_ru": "Настоятельно рекомендуется не создавать более 50 состояний (включая подсостояния). Все состояния должны быть четко и кратко описаны."
+}

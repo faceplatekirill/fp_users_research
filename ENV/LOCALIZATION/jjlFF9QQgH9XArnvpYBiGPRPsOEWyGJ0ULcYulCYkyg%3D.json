@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Rounds a number after the decimal point to 2 digits",
+ "loc_en": "Rounds a number after the decimal point to 2 digits",
+ "loc_kz": "Ондық бөлшектен кейінгі санды 2 цифрға дейін дөңгелектейді",
+ "loc_ru": "Округляет число после запятой до 2 цифр"
+}

@@ -1,0 +1,10 @@
+{
+ ".pattern": "/root/.patterns/.user",
+ "email": null,
+ "localization": null,
+ "memory_limit": null,
+ "phone": null,
+ "usergroups": [
+  "/root/.usergroups/.administrators"
+ ]
+}

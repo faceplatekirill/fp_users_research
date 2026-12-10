@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "start_hour",
+ "loc_en": "Start hour",
+ "loc_kz": "Басталу уақыты",
+ "loc_ru": "Время начала"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Password_will_be_generated_automatically_and_send_to_that_email.",
+ "loc_en": "Password will be generated automatically and send to that email.",
+ "loc_kz": "Пароль автоматты түрде жасалады және осы электрондық поштаға жіберіледі.",
+ "loc_ru": "Пароль будет сгенерирован автоматически и отправлен на данную электронную почту."
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "accept_range",
+ "loc_en": "Accept recommended time range?",
+ "loc_kz": "Ұсынылған уақыт аралығын қабылдау?",
+ "loc_ru": "Принять рекомендуемый диапазон времени?"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Проверка CRC",
+ "loc_en": "Check CRC",
+ "loc_kz": "CRC тексеру",
+ "loc_ru": "Проверка CRC"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Область фильтра не может быть удалена",
+ "loc_en": "The filter area cannot be deleted",
+ "loc_kz": "Сүзгі аймағын жою мүмкін емес",
+ "loc_ru": "Область фильтра не может быть удалена"
+}

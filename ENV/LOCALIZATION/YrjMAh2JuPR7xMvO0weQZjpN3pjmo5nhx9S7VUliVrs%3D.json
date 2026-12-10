@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Строка должна содержать 3 или более символов",
+ "loc_en": "The string must contain 3 or more characters",
+ "loc_kz": "Жолда 3 немесе одан да көп таңбалар болуы керек",
+ "loc_ru": "Строка должна содержать 3 или более символов"
+}

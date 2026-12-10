@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "new_user",
+ "loc_en": "New user",
+ "loc_kz": "Пайдаланушыны қосу",
+ "loc_ru": "Добавить пользователя"
+}

@@ -1,0 +1,270 @@
+{
+ ".pattern": "/root/.patterns/graph_engine_settings",
+ "settings": {
+  "edges": [
+   {
+    "prototype": "reactor",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i"
+      ]
+     }
+    ]
+   },
+   {
+    "prototype": "coupled reactor",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i",
+       "pole_j"
+      ]
+     },
+     {
+      "poles": [
+       "pole_i",
+       "pole_k"
+      ]
+     }
+    ]
+   },
+   {
+    "prototype": "current_limit_reactor",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i",
+       "pole_j"
+      ]
+     }
+    ]
+   },
+   {
+    "prototype": "earth_isolator",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i",
+       "_earth"
+      ],
+      "position": {
+       "_field": "state_graph_in"
+      }
+     }
+    ]
+   },
+   {
+    "prototype": "generator",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i",
+       "_energy"
+      ],
+      "position": {
+       "_field": "state"
+      }
+     }
+    ]
+   },
+   {
+    "prototype": "load",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i"
+      ]
+     }
+    ]
+   },
+   {
+    "prototype": "external_grid",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i"
+      ]
+     }
+    ]
+   },
+   {
+    "prototype": "line",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i",
+       "pole_j"
+      ]
+     }
+    ]
+   },
+   {
+    "prototype": "jumper",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i",
+       "pole_j"
+      ]
+     }
+    ]
+   },
+   {
+    "prototype": "circuit_breaker",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i",
+       "pole_j"
+      ],
+      "position": {
+       "_field": "out_value",
+       "_path": "state",
+       "_proto": "state"
+      },
+      "state_fields": {
+       "pole_i": "state_graph_i",
+       "pole_j": "state_graph_j"
+      }
+     }
+    ]
+   },
+   {
+    "prototype": "isolator",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i",
+       "pole_j"
+      ],
+      "position": {
+       "_field": "out_value",
+       "_path": "state",
+       "_proto": "state"
+      },
+      "state_fields": {
+       "pole_i": "state_graph_i",
+       "pole_j": "state_graph_j"
+      }
+     }
+    ]
+   },
+   {
+    "prototype": "auto-transformer-3w3t",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i",
+       "pole_j"
+      ]
+     },
+     {
+      "poles": [
+       "pole_i",
+       "pole_k"
+      ]
+     }
+    ]
+   },
+   {
+    "prototype": "transformer-3w3t",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i",
+       "pole_j"
+      ]
+     },
+     {
+      "poles": [
+       "pole_i",
+       "pole_k"
+      ]
+     }
+    ]
+   },
+   {
+    "prototype": "auto-transformer-2w2t",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i",
+       "pole_j"
+      ]
+     }
+    ]
+   },
+   {
+    "prototype": "transformer-2w2t",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i",
+       "pole_j"
+      ]
+     }
+    ]
+   },
+   {
+    "prototype": "single winding transformer",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i",
+       "pole_j"
+      ]
+     }
+    ]
+   },
+   {
+    "prototype": "voltage transformer",
+    "wiring": [
+     {
+      "poles": [
+       "pole_i"
+      ]
+     }
+    ]
+   }
+  ],
+  "nodes": [
+   {
+    "prototype": "terminal",
+    "source": {
+     "_field": "state"
+    },
+    "state_field": "state_graph"
+   },
+   {
+    "prototype": "line_break",
+    "source": {
+     "_field": "state"
+    },
+    "state_field": "state_graph"
+   },
+   {
+    "prototype": "bus terminal",
+    "source": {
+     "_field": "state_graph_in",
+     "_path": "U",
+     "_proto": "telemetry"
+    },
+    "state_field": "state_graph"
+   },
+   {
+    "external_source": {
+     "_field": "external_state",
+     "_out_field": "out_state"
+    },
+    "prototype": "line terminal",
+    "source": {
+     "_field": "state_graph_in",
+     "_path": "U",
+     "_proto": "telemetry"
+    },
+    "state_field": "state_graph"
+   }
+  ]
+ }
+}

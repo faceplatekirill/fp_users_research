@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "target_time",
+ "loc_en": "target_time",
+ "loc_kz": "Жоспарланған уақыт",
+ "loc_ru": "Запланированное время"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "scan_period",
+ "loc_en": "Scan period",
+ "loc_kz": "Кезеңді сканерлеу",
+ "loc_ru": "Период сканирования"
+}

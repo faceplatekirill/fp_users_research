@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Коэффициент задержки линии",
+ "loc_en": "Line Delay Ratio",
+ "loc_kz": "Желінің кідіріс коэффициенті",
+ "loc_ru": "Коэффициент задержки линии"
+}

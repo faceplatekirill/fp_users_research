@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Choose_role(s)_and_change_its_properties_for_a_specific_user",
+ "loc_en": "Choose role(s) and change its properties for a specific user",
+ "loc_kz": "Рөлді (дерді) таңдап, оның қасиеттерін белгілі бір пайдаланушы үшін өзгертіңіз",
+ "loc_ru": "Выберите роль(и) и измените ее свойства для конкретного пользователя"
+}

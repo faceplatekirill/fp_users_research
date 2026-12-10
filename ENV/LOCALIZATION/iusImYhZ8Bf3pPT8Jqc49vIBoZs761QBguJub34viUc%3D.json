@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Set the amount of time after which the line stop is considered idle in the process that is critical. As well as “stop_timeout” it starts counting from the moment the line was stopped.",
+ "loc_en": "Set the amount of time after which the line stop is considered idle in the process that is critical. As well as “stop_timeout” it starts counting from the moment the line was stopped.",
+ "loc_kz": "Қанша уақыттан кейін өндірістің тоқтап тұруы критикалдық болып саналатынын енгіземіз. «Өндірістің тоқтауы» секілді уақыт санағын линияның тоқтаған сәттен бастап санауды бастайды.",
+ "loc_ru": "Установите время, по истечении которого, останов линии считается простоем в процессе, то есть критическим. Так же как и “Останов производства” начинает отсчет от момента останова линии."
+}

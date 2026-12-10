@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Update the reason of the current state or set a new state with a new reason?",
+ "loc_en": "Update the reason of the current state or set a new state with a new reason?",
+ "loc_kz": "Ағымдағы күйдің себебін жаңарту немесе жаңа себеппен жаңа күй орнату керек пе?",
+ "loc_ru": "Обновить причину текущего состояния или установить новое состояние с новой причиной?"
+}

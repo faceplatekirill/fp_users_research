@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "downTime",
+ "loc_en": "downTime",
+ "loc_kz": "Тоқтау уақыты",
+ "loc_ru": "Время простоя"
+}

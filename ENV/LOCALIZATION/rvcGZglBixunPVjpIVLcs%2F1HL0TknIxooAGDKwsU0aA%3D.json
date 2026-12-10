@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "new_folder_name",
+ "loc_en": "New folder name",
+ "loc_kz": "Жаңа папка аты",
+ "loc_ru": "Название новой папки"
+}

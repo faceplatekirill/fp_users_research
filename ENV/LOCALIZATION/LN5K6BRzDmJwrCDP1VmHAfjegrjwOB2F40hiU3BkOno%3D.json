@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "changes_not_saved",
+ "loc_en": "Can not save changes",
+ "loc_kz": "Өзгерістерді сақтау мүмкін емес",
+ "loc_ru": "Не удалось сохранить изменения"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "uncommitted changes will be lost, do you want to commit ?",
+ "loc_en": "uncommitted changes will be lost, do you want to commit ?",
+ "loc_kz": "қабылданбаған өзгертулер жойылады, енгізгіңіз келе ме?",
+ "loc_ru": "Незафиксированные изменения будут потеряны. Хотите зафиксировать?"
+}

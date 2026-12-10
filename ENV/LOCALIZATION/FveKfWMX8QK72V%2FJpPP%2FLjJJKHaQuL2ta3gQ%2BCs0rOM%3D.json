@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "username",
+ "loc_en": "Username",
+ "loc_kz": "Пайдаланушы аты",
+ "loc_ru": "Имя пользователя"
+}

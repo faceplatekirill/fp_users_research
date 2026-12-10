@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "This field is required.",
+ "loc_en": "This field is required.",
+ "loc_kz": "Деректерді толтырыңыз",
+ "loc_ru": "Это поле обязательно к заполнению."
+}

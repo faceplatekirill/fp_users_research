@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "All your changes that were not pushed will be lost. Are you sure?",
+ "loc_en": "All your changes that were not pushed will be lost. Are you sure?",
+ "loc_kz": "Бастылмаған барлық өзгертулер жоғалады. Сіз сенімдісіз бе?",
+ "loc_ru": "Все ваши изменения, которые не были отправлены, будут потеряны. Вы уверены?"
+}

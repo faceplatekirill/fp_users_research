@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "timeout_for_sending_downtime_report",
+ "loc_en": "Timeout for sending downtime report",
+ "loc_kz": "Тоқтау уақыты жайлы есеп жіберу кідірісі",
+ "loc_ru": "Тайм-аут для отправки отчета о простое"
+}

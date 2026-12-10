@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "speedLoss",
+ "loc_en": "speedLoss",
+ "loc_kz": "Жылдамдықты жоғалту",
+ "loc_ru": "Потеря скорости"
+}

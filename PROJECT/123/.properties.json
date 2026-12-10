@@ -1,0 +1,50 @@
+{
+ ".pattern": "/root/.patterns/FOLDER",
+ "alias": null,
+ "disabled": false,
+ "favorite": null,
+ "icon": null,
+ "nodes": null,
+ "prototype": null,
+ "screen": {
+  "_events": {},
+  "_id": 1,
+  "_index": {
+   "1": []
+  },
+  "_items": {
+   "1": {
+    "_events": {},
+    "_id": 1,
+    "_type": "Rectangle",
+    "left": 340,
+    "top": -5
+   }
+  },
+  "_type": "Screen",
+  "height": 1014,
+  "left": 0,
+  "top": 0,
+  "width": 1914
+ },
+ "settings": null,
+ "title": null,
+ "view1": null,
+ "view10": null,
+ "view11": null,
+ "view12": null,
+ "view13": null,
+ "view14": null,
+ "view15": null,
+ "view2": null,
+ "view3": null,
+ "view4": null,
+ "view5": null,
+ "view6": null,
+ "view7": null,
+ "view8": null,
+ "view9": null,
+ "view_info": {
+  "screen": "screen"
+ }
+}

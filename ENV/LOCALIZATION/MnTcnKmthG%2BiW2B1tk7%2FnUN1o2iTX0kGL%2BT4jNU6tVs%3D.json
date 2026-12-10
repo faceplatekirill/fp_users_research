@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "next_available_time",
+ "loc_en": "Next available time",
+ "loc_kz": "Келесі қолжетімді уақыт",
+ "loc_ru": "Следующее доступное время"
+}

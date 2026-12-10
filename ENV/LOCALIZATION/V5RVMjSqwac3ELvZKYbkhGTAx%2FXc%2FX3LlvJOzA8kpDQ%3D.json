@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Server Port SMTP",
+ "loc_en": "Server Port SMTP",
+ "loc_kz": "SMTP серверінің порты",
+ "loc_ru": "Порт сервера SMTP"
+}

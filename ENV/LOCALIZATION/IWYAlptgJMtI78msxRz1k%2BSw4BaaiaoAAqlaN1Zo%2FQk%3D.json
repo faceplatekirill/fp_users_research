@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "illegal_symbols",
+ "loc_en": "The following characters are not allowed",
+ "loc_kz": "Келесі таңбалар рұқсат етілмеген",
+ "loc_ru": "Не допускаются следующие символы"
+}

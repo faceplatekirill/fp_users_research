@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "about_main_text",
+ "loc_en": "Faceplate is a comprehensive enterprise analytics platform that integrates IIoT, SCADA and MES technologies",
+ "loc_kz": "Faceplate – IIoT, SCADA және MES технологияларын біріктіретін кешенді кәсіпорын аналитикалық платформасы.",
+ "loc_ru": "Комплексная платформа «Faceplate» для анализа работы предприятия, включающая в себя технологии промышленного интернета вещей (IIoT), SCADA и MES"
+}

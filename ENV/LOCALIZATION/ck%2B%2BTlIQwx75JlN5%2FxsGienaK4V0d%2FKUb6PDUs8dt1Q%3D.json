@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Average Run Cycle Time",
+ "loc_en": "Average Run Cycle Time",
+ "loc_kz": "Орташа цикл уақыты",
+ "loc_ru": "Среднее время рабочего цикла"
+}

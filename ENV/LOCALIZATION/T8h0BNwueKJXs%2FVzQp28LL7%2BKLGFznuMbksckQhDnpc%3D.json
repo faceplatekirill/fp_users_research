@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Total Production RunTime",
+ "loc_en": "Total Production RunTime",
+ "loc_kz": "Жалпы өндірістің орындалу уақыты",
+ "loc_ru": "Общее время работы производства"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "select_state",
+ "loc_en": "Select state",
+ "loc_kz": "Статусты таңдаңыз",
+ "loc_ru": "Выберите состояние"
+}

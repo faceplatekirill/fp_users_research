@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Selected_report_will_be_shown",
+ "loc_en": "Selected report will be shown as a graph representative. It also has a filter to determine a special report by your choice.",
+ "loc_kz": "Таңдалған есеп график түрінде көрсетіледі. Таңдаған арнайы есепті анықтауға арналған есеп бар.",
+ "loc_ru": "Выбранный отчет будет показан в виде графика. Он также имеет фильтр для определения специального отчета по вашему выбору."
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Selected time range is unavailable for this unit",
+ "loc_en": "Selected time range is unavailable for this unit",
+ "loc_kz": "Бұл құрылғы үшін таңдалған уақыт диапазоны қолжетімді емес",
+ "loc_ru": "Выбранный диапазон времени недоступен для этого устройства"
+}

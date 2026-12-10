@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "split datetime",
+ "loc_en": "Separate date and time",
+ "loc_kz": "Күн мен уақытты бөлу",
+ "loc_ru": "Разделить дату и время"
+}

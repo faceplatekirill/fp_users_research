@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Неподдерживаемый тип соединения",
+ "loc_en": "Unsupported connection type",
+ "loc_kz": "Қолдау көрсетілмейтін қосылым түрі",
+ "loc_ru": "Неподдерживаемый тип соединения"
+}

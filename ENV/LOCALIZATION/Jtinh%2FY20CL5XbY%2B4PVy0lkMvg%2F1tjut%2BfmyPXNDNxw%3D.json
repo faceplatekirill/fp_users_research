@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "send_email",
+ "loc_en": "Send email",
+ "loc_kz": "Электрондық поштаны жіберу",
+ "loc_ru": "Отправить письмо"
+}

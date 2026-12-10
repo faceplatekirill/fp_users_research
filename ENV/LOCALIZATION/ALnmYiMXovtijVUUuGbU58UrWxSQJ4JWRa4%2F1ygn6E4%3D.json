@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "new_password",
+ "loc_en": "New password",
+ "loc_kz": "Жаңа пароль",
+ "loc_ru": "Новый пароль"
+}

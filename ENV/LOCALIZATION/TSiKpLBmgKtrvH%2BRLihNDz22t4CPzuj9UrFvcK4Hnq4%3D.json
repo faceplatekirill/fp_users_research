@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "choose_process_for_unit_widget",
+ "loc_en": "Choose process for online board",
+ "loc_kz": "Монитор үшін процесс таңдаңыз",
+ "loc_ru": "Выберите процесс для монитора"
+}

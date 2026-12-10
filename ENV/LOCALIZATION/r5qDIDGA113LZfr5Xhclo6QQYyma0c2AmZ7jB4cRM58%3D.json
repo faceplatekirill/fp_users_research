@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Программный идентификатор OPC сервера",
+ "loc_en": "OPC server ID",
+ "loc_kz": "OPC серверінің бағдарламалық идентификаторы",
+ "loc_ru": "Программный идентификатор OPC сервера"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Некорректный формат ip",
+ "loc_en": "Invalid IP or hostname format",
+ "loc_kz": "Қате ip пішімі",
+ "loc_ru": "Некорректный формат ip"
+}

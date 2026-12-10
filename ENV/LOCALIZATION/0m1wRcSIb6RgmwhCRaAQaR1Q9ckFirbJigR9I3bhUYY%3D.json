@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "schedule_create_valiedate_text",
+ "loc_en": "You are trying to create a team schedule that starts with elapsed start time",
+ "loc_kz": "Сіз өткен басталу уақытымен басталатын топ кестесін жасауға әрекет жасап жатырсыз",
+ "loc_ru": "Вы пытаетесь создать групповое расписание, которое начинается с истекшего времени начала."
+}

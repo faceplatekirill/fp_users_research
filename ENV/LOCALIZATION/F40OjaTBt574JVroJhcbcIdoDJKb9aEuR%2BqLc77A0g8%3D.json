@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "select_unit",
+ "loc_en": "Select unit",
+ "loc_kz": "Орналасу жерін таңдаңыз",
+ "loc_ru": "Выберите местоположение"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "commit message is required",
+ "loc_en": "Commit message is required",
+ "loc_kz": "Қабылдау туралы хабарлама қажет",
+ "loc_ru": "Требуется сообщение про изменения"
+}

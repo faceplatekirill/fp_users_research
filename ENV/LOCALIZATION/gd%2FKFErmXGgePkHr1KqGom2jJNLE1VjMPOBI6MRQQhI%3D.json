@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "availability_success",
+ "loc_en": "Selected date is available to set your team on.",
+ "loc_kz": "Таңдалған күн сіздің командаңызға орнату үшін қолжетімді.",
+ "loc_ru": "Выбранная дата доступна для установки вашей команды."
+}

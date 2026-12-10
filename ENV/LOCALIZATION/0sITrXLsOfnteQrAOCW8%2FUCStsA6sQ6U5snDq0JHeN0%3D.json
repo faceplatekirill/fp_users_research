@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Не удалось найти выбранный в кэш элемента, обновить кэш?",
+ "loc_en": "Couldn't find the item selected in the cache, refresh the cache?",
+ "loc_kz": "Кэште таңдалған элементті табу, кэшті жаңарту мүмкін емес пе?",
+ "loc_ru": "Не удалось найти выбранный в кэш элемента, обновить кэш?"
+}

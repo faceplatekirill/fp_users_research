@@ -1,0 +1,4 @@
+{
+ ".pattern": "/root/.patterns/IMAGE",
+ "body": "<svg width=\"74\" height=\"22\" viewBox=\"0 0 74 22\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<line y1=\"11.5\" x2=\"20\" y2=\"11.5\" stroke=\"black\"/>\n<line y1=\"-0.5\" x2=\"20\" y2=\"-0.5\" transform=\"matrix(-1 0 0 1 74 12)\" stroke=\"black\"/>\n<line y1=\"-0.5\" x2=\"20\" y2=\"-0.5\" transform=\"matrix(0 -1 -1 0 53 22)\" stroke=\"black\"/>\n<line y1=\"-0.5\" x2=\"20\" y2=\"-0.5\" transform=\"matrix(0 -1 -1 0 20 22)\" stroke=\"black\"/>\n<circle cx=\"22\" cy=\"2\" r=\"2\" fill=\"black\"/>\n<path d=\"M54 22L51.2455 16.9259L48.2285 21.8484L54 22ZM22.7387 3.4263L49.902 20.0748L50.4246 19.2222L23.2613 2.5737L22.7387 3.4263Z\" fill=\"black\"/>\n</svg>\n"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Коэффициент расчета нагрузки (только для Linux)",
+ "loc_en": "Load factor (Linux only)",
+ "loc_kz": "Жүктемені есептеу коэффициенті (тек Linux үшін)",
+ "loc_ru": "Коэффициент расчета нагрузки (только для Linux)"
+}

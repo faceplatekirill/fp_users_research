@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Git restore commit success",
+ "loc_en": "Git restore commit success",
+ "loc_kz": "Жергілікті өзгерістер сәтті қалпына келтірілді",
+ "loc_ru": "Локальные изменения восстановлены успешно"
+}

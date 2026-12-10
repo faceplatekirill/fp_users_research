@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "must_add_localization",
+ "loc_en": "Must be added to localization",
+ "loc_kz": "Локализацияға қосу керек",
+ "loc_ru": "Необходимо добавить в локализацию"
+}

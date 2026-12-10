@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "successfully_compiled",
+ "loc_en": "Successfully compiled",
+ "loc_kz": "Сәтті құрастырылды",
+ "loc_ru": "Успешно скомпилировано"
+}

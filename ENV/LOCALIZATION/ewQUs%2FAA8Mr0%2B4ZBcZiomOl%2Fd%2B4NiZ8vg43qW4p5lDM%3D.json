@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Small Stop Count",
+ "loc_en": "Small Stop Count",
+ "loc_kz": "Кіші тоқтау саны",
+ "loc_ru": "Счетчик коротких остановов"
+}

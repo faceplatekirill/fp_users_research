@@ -1,0 +1,4 @@
+{
+ ".pattern": "/root/.patterns/IMAGE",
+ "body": "<svg width=\"210\" height=\"210\" viewBox=\"0 0 210 210\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle cx=\"105\" cy=\"105\" r=\"104.5\" fill=\"#808080\" stroke=\"black\"/>\n<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M105 1L209 105L105 209L105.707 209.707L209.707 105.707L209 105L209.707 104.293L105.707 0.292893L105 1Z\" fill=\"black\"/>\n</svg>\n"
+}

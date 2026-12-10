@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "alert_text",
+ "loc_en": "Alert! Can’t assign this shift",
+ "loc_kz": "Ескерту! Бұл ауысымды тағайындау мүмкін емес",
+ "loc_ru": "Предупреждение! Невозможно назначить эту смену"
+}

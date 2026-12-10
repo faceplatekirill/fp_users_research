@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "new_task_schedule",
+ "loc_en": "new_task_schedule",
+ "loc_kz": "Тапсырмалар кестесін қосу",
+ "loc_ru": "Добавить расписание задач"
+}

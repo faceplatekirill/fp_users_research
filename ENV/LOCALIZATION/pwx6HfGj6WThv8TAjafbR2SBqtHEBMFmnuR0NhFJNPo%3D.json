@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Ошибка получения данных, обновить?",
+ "loc_en": "Error retrieving data, update?",
+ "loc_kz": "Деректерді алу қатесі, жаңарту?",
+ "loc_ru": "Ошибка получения данных, обновить?"
+}

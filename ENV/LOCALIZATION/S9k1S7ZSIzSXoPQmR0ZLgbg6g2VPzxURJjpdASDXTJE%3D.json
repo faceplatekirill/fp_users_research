@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "warning",
+ "loc_en": "warning",
+ "loc_kz": "ескерту",
+ "loc_ru": "предупреждение"
+}

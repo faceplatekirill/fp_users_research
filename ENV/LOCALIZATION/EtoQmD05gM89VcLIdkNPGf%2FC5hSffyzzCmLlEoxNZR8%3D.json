@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "performanceLostTime",
+ "loc_en": "Performance Lost Time",
+ "loc_kz": "Өнімділіктің жоғалуы уақыты",
+ "loc_ru": "Потеря производительности по времени"
+}

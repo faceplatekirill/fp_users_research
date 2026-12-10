@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "yyyy-MM-dd HH:mm:ss",
+ "loc_en": "yyyy-MM-dd HH:mm:ss",
+ "loc_kz": "жжжж-аа-кк саг:мин:сек",
+ "loc_ru": "гггг-мм-дд час:мин:сек"
+}

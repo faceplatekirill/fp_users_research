@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Имя модуля не найдено",
+ "loc_en": "Module name not found",
+ "loc_kz": "Модуль атауы табылмады",
+ "loc_ru": "Имя модуля не найдено"
+}

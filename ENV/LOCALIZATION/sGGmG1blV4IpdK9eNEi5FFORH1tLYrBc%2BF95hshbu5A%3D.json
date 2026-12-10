@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "При сохранении процесс отправки будет возобновлен с укзанной момента, продолжить?",
+ "loc_en": "When saving, the sending process will be resumed from the specified moment, continue?",
+ "loc_kz": "Сақтау кезінде жөнелту процесі жаңартылған сәттен бастап жалғасады ма?",
+ "loc_ru": "При сохранении процесс отправки будет возобновлен с укзанной момента, продолжить?"
+}

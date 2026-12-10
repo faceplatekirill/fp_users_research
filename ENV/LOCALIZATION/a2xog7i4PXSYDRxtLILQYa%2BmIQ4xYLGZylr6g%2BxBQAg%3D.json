@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Execute on changing variables values",
+ "loc_en": "Execute on changing variables values",
+ "loc_kz": "Айнымалы мәндер өзгерген кезде орындау",
+ "loc_ru": "Выполнять при изменении значений"
+}

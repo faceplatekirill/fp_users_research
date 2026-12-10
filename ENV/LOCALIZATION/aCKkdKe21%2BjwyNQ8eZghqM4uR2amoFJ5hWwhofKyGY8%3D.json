@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "low_quality",
+ "loc_en": "Low quality",
+ "loc_kz": "Сапа шегі",
+ "loc_ru": "Предел качества"
+}

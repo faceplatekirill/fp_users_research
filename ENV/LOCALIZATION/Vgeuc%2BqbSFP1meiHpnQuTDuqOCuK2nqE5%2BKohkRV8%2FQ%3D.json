@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "fp_aggregates:integral_pos",
+ "loc_en": "Integral of positive values",
+ "loc_kz": "Оң мәндердің интегралы",
+ "loc_ru": "Интеграл положительных значений"
+}

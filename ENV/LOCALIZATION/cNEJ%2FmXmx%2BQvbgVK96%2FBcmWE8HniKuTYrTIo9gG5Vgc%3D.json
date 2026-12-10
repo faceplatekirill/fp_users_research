@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Если значение не заполнено, предел будет выставлен автоматически",
+ "loc_en": "If the value is not defined, the limit will be set automatically",
+ "loc_kz": "Егер мән толтырылмаса, шегі автоматты түрде орнатылады",
+ "loc_ru": "Если значение не заполнено, предел будет выставлен автоматически"
+}

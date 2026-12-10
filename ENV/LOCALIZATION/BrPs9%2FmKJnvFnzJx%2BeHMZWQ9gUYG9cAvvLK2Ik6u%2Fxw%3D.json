@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "URL address to send settings, command etc. from the center to the remote control room",
+ "loc_en": "URL address to send settings, command etc. from the center to the remote control room",
+ "loc_kz": "Параметрлер мен командаларды орталықтан қашық жіберу URL-і",
+ "loc_ru": "URL для отправки настроек, команд и т.д. в удалённый центр"
+}

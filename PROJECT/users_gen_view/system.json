@@ -1,0 +1,48 @@
+{
+ ".pattern": "/root/FP/prototypes/user_proto/fields",
+ "alias": null,
+ "comment": null,
+ "disabled": false,
+ "email": null,
+ "favorite": false,
+ "favorite_screens": [
+  [
+   "/root/FP/PROJECT/123",
+   null
+  ],
+  [
+   "/root/FP/PROJECT/234",
+   null
+  ]
+ ],
+ "groups": [],
+ "icon": null,
+ "localization": "loc_ru",
+ "memory_limit": 1000,
+ "nodes": [],
+ "phone": "+77007778899",
+ "prototype": "/root/FP/prototypes/user_proto/content",
+ "screen": null,
+ "settings": null,
+ "title": null,
+ "usergroups": [
+  "/root/FP/PROJECT/123",
+  "/root/FP/PROJECT/234"
+ ],
+ "view1": null,
+ "view10": null,
+ "view11": null,
+ "view12": null,
+ "view13": null,
+ "view14": null,
+ "view15": null,
+ "view2": null,
+ "view3": null,
+ "view4": null,
+ "view5": null,
+ "view6": null,
+ "view7": null,
+ "view8": null,
+ "view9": null,
+ "view_info": null
+}

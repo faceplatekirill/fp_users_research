@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "order_by",
+ "loc_en": "Order by (selected metrics n dimensions)",
+ "loc_kz": "Таңдалған көрсеткіштер мен параметрлер бойынша ретке келтіру",
+ "loc_ru": "Упорядочить по (выбранным показателям и параметрам)"
+}

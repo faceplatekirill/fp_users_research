@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Длина пароля должна быть не менее 6 символов",
+ "loc_en": "Password length must be at least 6 characters",
+ "loc_kz": "Құпия сөздің ұзындығы кемінде 6 таңба болуы керек",
+ "loc_ru": "Длина пароля должна быть не менее 6 символов"
+}

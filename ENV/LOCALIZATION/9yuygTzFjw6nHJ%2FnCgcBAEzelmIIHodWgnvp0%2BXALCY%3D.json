@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Шаблон неопределен, убедитесь в правильности типа выбранной привязки",
+ "loc_en": "Template is undefined, make sure the selected binding type is correct",
+ "loc_kz": "Үлгі белгісіз, таңдалған сілтеме түрінің дұрыстығына көз жеткізіңіз",
+ "loc_ru": "Шаблон неопределен, убедитесь в правильности типа выбранной привязки"
+}

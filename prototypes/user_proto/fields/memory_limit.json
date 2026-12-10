@@ -1,0 +1,14 @@
+{
+ ".pattern": "/root/.patterns/.field",
+ "autoincrement": null,
+ "default": 1000,
+ "excel": true,
+ "export": true,
+ "index": [],
+ "proto": true,
+ "required": null,
+ "rt": true,
+ "storage": ":atom:ramdisc",
+ "subtype": null,
+ "type": ":atom:integer"
+}

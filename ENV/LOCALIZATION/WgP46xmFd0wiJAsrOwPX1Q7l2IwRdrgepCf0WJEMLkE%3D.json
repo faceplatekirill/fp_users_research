@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Ошибка обновления базы тегов. Рекомендуется перезагрузить страницу",
+ "loc_en": "Error updating tags database. Recommended to reload the page",
+ "loc_kz": "Тегтер базасын жаңарту қатесі. Бетті қайта жүктеу ұсынылады",
+ "loc_ru": "Ошибка обновления базы тегов. Рекомендуется перезагрузить страницу"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "User saved, but personal trends folder could not be prepared.",
+ "loc_en": "User saved, but personal trends folder could not be prepared.",
+ "loc_kz": "Пайдаланушы сақталды, бірақ жеке трендтер қалтасын дайындау мүмкін болмады.",
+ "loc_ru": "Пользователь сохранён, но не удалось подготовить личную папку трендов."
+}

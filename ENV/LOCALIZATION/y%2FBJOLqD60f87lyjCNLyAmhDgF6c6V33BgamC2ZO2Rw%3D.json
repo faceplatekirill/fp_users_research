@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "cant_find",
+ "loc_en": "Can not find requested field",
+ "loc_kz": "Сұралған өрісті табу мүмкін емес",
+ "loc_ru": "Не удалось найти запрашиваемое поле"
+}

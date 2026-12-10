@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Converts a number to speed format",
+ "loc_en": "Converts a number to p / h m s format",
+ "loc_kz": "Санды p / h m s форматына түрлендіреді",
+ "loc_ru": "Преобразует число в формат p / h m s"
+}

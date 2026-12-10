@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Ошибка получение параметров скрипта",
+ "loc_en": "Can not load script from server",
+ "loc_kz": "Сценарий параметрлерін алу қатесі",
+ "loc_ru": "Ошибка получение параметров скрипта"
+}

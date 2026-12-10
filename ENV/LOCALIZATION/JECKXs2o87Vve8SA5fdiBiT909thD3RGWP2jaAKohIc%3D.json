@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Пароль не соотвествует требованиям",
+ "loc_en": "Password is not valid",
+ "loc_kz": "Құпия сөз талаптарға сәйкес келмейді",
+ "loc_ru": "Пароль не соотвествует требованиям"
+}

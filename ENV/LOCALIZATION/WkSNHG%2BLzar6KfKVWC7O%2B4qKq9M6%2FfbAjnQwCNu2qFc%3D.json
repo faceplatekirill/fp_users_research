@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "dnd_target_process_error",
+ "loc_en": "The selected and transferred task in different processes",
+ "loc_kz": "Таңдалған және тасымалданған тапсырма әртүрлі процестерде",
+ "loc_ru": "Выбранная и переносимая задача в разных процессах"
+}

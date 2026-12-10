@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "your_top_loss_is",
+ "loc_en": "Your top loss is",
+ "loc_kz": "Ең үлкен шығын",
+ "loc_ru": "Наибольшая потеря составляет"
+}

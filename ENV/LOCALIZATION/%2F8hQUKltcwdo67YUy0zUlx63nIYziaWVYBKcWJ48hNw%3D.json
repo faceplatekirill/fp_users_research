@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "table_drag_drop_first",
+ "loc_en": "\"The table row supports drag and drop functionality. It changes time of dropped element as well as its adjacent rows.Drag and drop works for the \"\"Queued\"\" or \"\"Interrupted\"\" state tasks.\"",
+ "loc_kz": "\"Кесте жолы енді орын ауыстыру функциясын қолдайды. Ол түсірілген элементтің уақытын өзгертеді, сонымен қатар көрші жолдардың уақытын өзгерте алады.Орын ауыстыру \"\"Кезекте\"\" немесе \"\"Үзілді\"\" күйіндегі тапсырмалар үшін жұмыс істейді.\"",
+ "loc_ru": "Строка таблицы поддерживает функцию перетаскивания. Она изменяет время перетаскиваемого элемента, а также может поменять время соседних строк.Перетаскивание работает для задач в состоянии «В очереди» или «Прервано»."
+}

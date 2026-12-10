@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Число байтов в причине передачи",
+ "loc_en": "Number of bytes in reason for transmission",
+ "loc_kz": "Берілу себебіндегі байттар саны",
+ "loc_ru": "Число байтов в причине передачи"
+}

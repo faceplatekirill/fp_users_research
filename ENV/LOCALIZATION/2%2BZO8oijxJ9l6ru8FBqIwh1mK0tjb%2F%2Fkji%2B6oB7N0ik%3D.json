@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "table_drag_drop_last",
+ "loc_en": "Important! If the products belong to different processes and/or the task execution time is up the element will not be dropped.",
+ "loc_kz": "Маңызды! Егер өнімдер әртүрлі процестерге жатса және / немесе тапсырманың орындалу уақыты өтсе, элементтер ауыстырылмайды.",
+ "loc_ru": "Важно! Если продукты принадлежат разным процессам и/или время исполнения задачи прошло, элементы не поменяются местами."
+}

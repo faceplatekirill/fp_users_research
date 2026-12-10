@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "item path",
+ "loc_en": "Item path",
+ "loc_kz": "Элемент жолы",
+ "loc_ru": "Путь до элемента"
+}

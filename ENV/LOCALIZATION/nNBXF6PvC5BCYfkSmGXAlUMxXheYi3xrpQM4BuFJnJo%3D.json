@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Startup Reject Lost Time",
+ "loc_en": "Startup Reject Lost Time",
+ "loc_kz": "Іске қосудан бас тарту жоғалған уақыты",
+ "loc_ru": "Брак при запуске по времени"
+}

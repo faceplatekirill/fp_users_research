@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Задание размера экрана клиента",
+ "loc_en": "Set client screen size",
+ "loc_kz": "Клиенттің экран өлшемін орнату",
+ "loc_ru": "Задание размера экрана клиента"
+}

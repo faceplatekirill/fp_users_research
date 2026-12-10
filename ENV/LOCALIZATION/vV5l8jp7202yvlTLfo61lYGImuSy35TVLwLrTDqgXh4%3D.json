@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Ошибка соединения с сервером",
+ "loc_en": "Server connection error",
+ "loc_kz": "Серверге қосылу қатесі",
+ "loc_ru": "Ошибка соединения с сервером"
+}

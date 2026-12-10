@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "dnd_target_time_error",
+ "loc_en": "The selected or transferred task is not up-to-date in time",
+ "loc_kz": "Таңдалған немесе тасымалданған тапсырма уақытқа сәйкес келмейді",
+ "loc_ru": "Выбранная или переносимая задача не актуальна по времени"
+}

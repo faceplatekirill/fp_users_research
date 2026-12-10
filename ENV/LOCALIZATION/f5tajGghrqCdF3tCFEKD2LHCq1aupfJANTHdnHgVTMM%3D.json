@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "doesnt_deleted",
+ "loc_en": "Can not delete",
+ "loc_kz": "Жою мүмкін емес",
+ "loc_ru": "Не удалось удалить"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Ограничение памяти (МБ)",
+ "loc_en": "Memory Limit (MB)",
+ "loc_kz": "Жадты шектеу (МБ)",
+ "loc_ru": "Ограничение памяти (МБ)"
+}

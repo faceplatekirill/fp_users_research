@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "You are going to delete all the repository connection settings. Are you sure?",
+ "loc_en": "You are going to delete all the repository connection settings. Are you sure?",
+ "loc_kz": "Сіз барлық репозиторий қосылым параметрлерін жоясыз. Сіз сенімдісіз бе?",
+ "loc_ru": "Вы собираетесь удалить все настройки подключения к репозиторию. Вы уверены?"
+}

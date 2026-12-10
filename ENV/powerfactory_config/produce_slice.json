@@ -1,0 +1,96 @@
+{
+ ".pattern": "/root/.patterns/powerfactory_config",
+ "mapping": {
+  "in": {},
+  "in_path_mapping": {
+   "\\\\": "/",
+   "^Grid": "/root/FP/PROJECT"
+  },
+  "out": {
+   "/root/FP/prototypes/auto-transformer-2w2t/fields": {
+    "ElmTr2": {
+     "$path": {
+      "params": {
+       "nntap": "tap/archives/out_value"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/auto-transformer-3w3t/fields": {
+    "ElmTr3": {
+     "$path": {
+      "params": {
+       "n3tap_h": "tap/archives/out_value",
+       "n3tap_l": "pole_i:tap/archives/out_value",
+       "n3tap_m": "pole_j:tap/archives/out_value"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/circuit_breaker/fields": {
+    "ElmCoup": {
+     "$path": {
+      "params": {
+       "on_off": "state/archives/out_value"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/generator/fields": {
+    "ElmSym": {
+     "$path": {
+      "params": {
+       "pgini": "P/archives/out_value",
+       "qgini": "Q/archives/out_value"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/isolator/fields": {
+    "ElmCoup": {
+     "$path": {
+      "params": {
+       "on_off": "state/archives/out_value"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/load/fields": {
+    "ElmLod": {
+     "$path": {
+      "params": {
+       "plini": "P/archives/out_value",
+       "qlini": "Q/archives/out_value"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/transformer-2w2t/fields": {
+    "ElmTr2": {
+     "$path": {
+      "params": {
+       "nntap": "tap/archives/out_value"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/transformer-3w3t/fields": {
+    "ElmTr3": {
+     "$path": {
+      "params": {
+       "n3tap_h": "tap/archives/out_value",
+       "n3tap_l": "pole_i:tap/archives/out_value",
+       "n3tap_m": "pole_j:tap/archives/out_value"
+      }
+     }
+    }
+   }
+  },
+  "out_path_mapping": {
+   "^/root/FP/PROJECT/(?<COUNTRY>[\\w-_]*)/(?<REGION>[\\w-_ ]*)/(?<SUBSTATION>[\\w-_ ]*)/(?<VCLASS>[\\w-_ ]*)/": "Grid\\\\<COUNTRY>\\\\<REGION>\\\\<SUBSTATION>\\\\<VCLASS>\\\\",
+   "^/root/FP/PROJECT/(?<COUNTRY>[\\w-_]*)/(?<REGION>[\\w-_]*)/@lines/": "Grid\\\\<COUNTRY>\\\\<REGION>\\\\@lines\\\\",
+   "^/root/FP/PROJECT/(?<COUNTRY>[\\w-_]*)/@lines/": "Grid\\\\<COUNTRY>\\\\@lines\\\\",
+   "^/root/FP/PROJECT/@lines/": "Grid\\\\@lines\\\\"
+  }
+ }
+}

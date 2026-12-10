@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Буквенная часть пароля должна содержать как строчные, так и прописные (заглавные) буквы",
+ "loc_en": "The literal part of the password must contain both lowercase and uppercase (capital) letters",
+ "loc_kz": "Құпия сөздің әріптік бөлігінде кіші әріптер де, бас (бас) әріптер де болуы керек",
+ "loc_ru": "Буквенная часть пароля должна содержать как строчные, так и прописные (заглавные) буквы"
+}

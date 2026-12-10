@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "role_name",
+ "loc_en": "Role name",
+ "loc_kz": "Рөл атауы",
+ "loc_ru": "Название роли"
+}

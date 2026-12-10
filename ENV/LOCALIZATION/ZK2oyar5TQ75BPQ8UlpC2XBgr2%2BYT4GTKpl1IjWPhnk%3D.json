@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "select_users",
+ "loc_en": "Select users",
+ "loc_kz": "Пайдаланушыларды таңдаңыз",
+ "loc_ru": "Выберите пользователей"
+}

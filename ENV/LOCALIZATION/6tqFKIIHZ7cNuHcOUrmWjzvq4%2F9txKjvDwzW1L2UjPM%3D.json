@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "The username or password is not correct",
+ "loc_en": "The username or password is not correct",
+ "loc_kz": "Пайдаланушы аты немесе құпия сөз дұрыс емес",
+ "loc_ru": "Неверный логин или пароль"
+}

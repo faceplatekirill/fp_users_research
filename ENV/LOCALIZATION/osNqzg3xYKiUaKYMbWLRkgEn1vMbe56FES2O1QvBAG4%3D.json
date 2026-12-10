@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Clone existing repository",
+ "loc_en": "Clone existing repository",
+ "loc_kz": "Бар репозиторийді клондау",
+ "loc_ru": "Клонировать существующий репозиторий"
+}

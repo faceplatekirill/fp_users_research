@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Reject Speed",
+ "loc_en": "Reject Speed",
+ "loc_kz": "Бас тарту жылдамдық",
+ "loc_ru": "Скорость формирования брака"
+}

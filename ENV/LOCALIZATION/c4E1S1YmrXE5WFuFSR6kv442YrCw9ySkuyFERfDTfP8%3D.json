@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "avg_ideal_cycle_time",
+ "loc_en": "Avg. Ideal Cycle Time",
+ "loc_kz": "Орташа идеал цикл уақыты",
+ "loc_ru": "Средн. идеальное время цикла"
+}

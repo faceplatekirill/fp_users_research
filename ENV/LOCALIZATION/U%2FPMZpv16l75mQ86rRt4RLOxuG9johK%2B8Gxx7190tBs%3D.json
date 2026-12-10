@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Set the amount of time allowed for a minor stop in the process. The countdown starts immediately from the moment the production line stops and as soon as the time set for “stop_timeout” passes the line state “Run” which is displayed on the operator panel changes to the “Stop” state.",
+ "loc_en": "Set the amount of time allowed for a minor stop in the process. The countdown starts immediately from the moment the production line stops and as soon as the time set for “stop_timeout” passes the line state “Run” which is displayed on the operator panel changes to the “Stop” state.",
+ "loc_kz": "Процестің аз уақытқа тоқтауға рұқсат етілген уақытты орнатыңыз. Уақыт санағы линияның тоқтаған уақытынан бастап саналады және «Өндірістің тоқтауы» үшін белгіленген уақыт мөлшері өткеннен кейін оператор тақтасында көрсетілетін «Жұмыс үстінде» күйі «Тоқтау» күйіне ауысады.",
+ "loc_ru": "Установите время, допустимое для мелкого останова в процессе. Отсчет начинается сразу с момента останова производственной линии и как только проходит заданное для “Остановка производства” количество времени, то состояние линии “В работе”, отображаемое в панели оператора, переходит в состояние “Останов”."
+}

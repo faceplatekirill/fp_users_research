@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "process_will_be_cancelled",
+ "loc_en": "Process will be cancelled!",
+ "loc_kz": "Процесс жойылады!",
+ "loc_ru": "Процесс будет отменен!"
+}

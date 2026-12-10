@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Ошибка получения настроек пользователя",
+ "loc_en": "Can not load user settings",
+ "loc_kz": "Пайдаланушы параметрлерін алу қатесі",
+ "loc_ru": "Ошибка получения настроек пользователя"
+}

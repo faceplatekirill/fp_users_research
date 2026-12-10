@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "The number of product units in one pallet-package.",
+ "loc_en": "The number of product units in one pallet/package.",
+ "loc_kz": "Бір паллеттегі/қаптамадағы өнімнің саны.",
+ "loc_ru": "Количество единиц продукции в одной паллете/упаковке."
+}

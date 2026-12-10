@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Таймаут (мс)",
+ "loc_en": "Timeout (ms)",
+ "loc_kz": "Таймаут (мс)",
+ "loc_ru": "Таймаут (мс)"
+}

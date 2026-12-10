@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "process_taken",
+ "loc_en": "Process is already taken by",
+ "loc_kz": "Процесс бос емес",
+ "loc_ru": "Процесс уже занят"
+}

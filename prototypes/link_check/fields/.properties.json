@@ -1,0 +1,9 @@
+{
+ ".pattern": "/root/.patterns/.pattern",
+ "behaviour": null,
+ "comment": null,
+ "groups": null,
+ "icon": null,
+ "is_abstract": null,
+ "parent_pattern": "/root/.patterns/prototype"
+}

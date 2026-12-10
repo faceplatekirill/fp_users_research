@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Ошибка получения информации по узлу",
+ "loc_en": "No information available for the node",
+ "loc_kz": "Түйін бойынша ақпарат алу қатесі",
+ "loc_ru": "Ошибка получения информации по узлу"
+}

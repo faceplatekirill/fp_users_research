@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Удаляемый узел должен быть остановлен",
+ "loc_en": "Stop node before remove",
+ "loc_kz": "Жойылатын түйін тоқтатылуы керек",
+ "loc_ru": "Удаляемый узел должен быть остановлен"
+}

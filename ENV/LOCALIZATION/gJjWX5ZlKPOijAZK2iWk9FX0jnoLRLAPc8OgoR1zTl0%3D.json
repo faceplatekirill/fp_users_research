@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Пароль пользователя должен отвечать следующим требованиям:",
+ "loc_en": "The user password must meet the following requirements:",
+ "loc_kz": "Пайдаланушы құпия сөзі келесі талаптарға сай болуы керек:",
+ "loc_ru": "Пароль пользователя должен отвечать следующим требованиям:"
+}

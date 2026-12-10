@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "cancel_panel_tooltip",
+ "loc_en": "Reset the current task/team in case of an Unit panel failure",
+ "loc_kz": "Оператор тақтасы бұзылған жағдайда ағымдағы тапсырманы/топты қалпына келтіріңіз",
+ "loc_ru": "Сбросить текущую задачу/команду в случае неисправности панели оператора"
+}

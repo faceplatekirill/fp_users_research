@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "invalid_path",
+ "loc_en": "Invalid path",
+ "loc_kz": "Қате",
+ "loc_ru": "Неправильный путь"
+}

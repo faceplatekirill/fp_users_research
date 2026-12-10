@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "URL адрес узла",
+ "loc_en": "URL node address",
+ "loc_kz": "Хосттың URL мекенжайы",
+ "loc_ru": "URL адрес узла"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Stop Runtime",
+ "loc_en": "Stop Runtime",
+ "loc_kz": "Runtime Тоқтату",
+ "loc_ru": "Остановить Runtime"
+}

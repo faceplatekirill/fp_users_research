@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "new_metric",
+ "loc_en": "New metric",
+ "loc_kz": "Жаңа метрика",
+ "loc_ru": "Создать метрику"
+}

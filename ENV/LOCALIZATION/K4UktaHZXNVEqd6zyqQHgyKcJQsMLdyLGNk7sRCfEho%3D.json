@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Аутентификация по сертификату",
+ "loc_en": "Certificate Authentication",
+ "loc_kz": "Сертификат бойынша Аутентификация",
+ "loc_ru": "Аутентификация по сертификату"
+}

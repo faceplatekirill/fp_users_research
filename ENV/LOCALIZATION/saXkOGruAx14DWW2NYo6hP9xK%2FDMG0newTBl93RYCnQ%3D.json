@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Ошибка получения параметров отчета",
+ "loc_en": "Can not load report",
+ "loc_kz": "Есеп параметрлерін алу қатесі",
+ "loc_ru": "Ошибка получения параметров отчета"
+}

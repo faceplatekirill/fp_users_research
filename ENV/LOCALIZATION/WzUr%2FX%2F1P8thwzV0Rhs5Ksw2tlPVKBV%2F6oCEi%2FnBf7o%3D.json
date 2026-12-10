@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Ошибка открытия экрана",
+ "loc_en": "Screen not found",
+ "loc_kz": "Экранды ашу қатесі",
+ "loc_ru": "Ошибка открытия экрана"
+}

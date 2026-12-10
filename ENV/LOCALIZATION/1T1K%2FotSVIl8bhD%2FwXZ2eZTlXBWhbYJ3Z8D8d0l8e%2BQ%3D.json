@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "The time needed to prepare the line for the next shift or for the product-packaging change (cleaning, changing labels, ingredients, etc.).",
+ "loc_en": "The time needed to prepare the line for the next shift or for the product/packaging change (cleaning, changing labels, ingredients, etc.).",
+ "loc_kz": "Линияны келесі ауысымға дайындауға немесе өнімді/қаптаманы ауыстыруға (жинастыру, этикетка ауыстыру, ингредиент ауыстыру және т.б.) қажетті уақыт.",
+ "loc_ru": "Время, необходимое для подготовки линии для следующей смены или  замены продукта/упаковки (уборки, замены этикеток, ингредиентов и т.д.)."
+}

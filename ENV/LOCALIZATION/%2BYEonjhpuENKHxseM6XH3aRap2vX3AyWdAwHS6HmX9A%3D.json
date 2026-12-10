@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Set the percentage of acceptable quality. If the threshold is exceeded the production goes into a state of low quality, thereby informing us about the excess of the number of rejects.",
+ "loc_en": "Set the percentage of acceptable quality. If the threshold is exceeded the production goes into a state of low quality, thereby informing us about the excess of the number of rejects.",
+ "loc_kz": "Сапаның шекті пайызын орнатыңыз. Шекті асып кеткен жағдайда өндіріс «төмен сапа» қалпына көшеді, осылайша ақаулардың санының шектен асып кетуі жөнінде хабарлайды.",
+ "loc_ru": "Установите процент допустимого качества. В случае превышения порога, производство переходит в состояние низкого качества, тем самым информирует о превышении количества браков."
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "confirm_password",
+ "loc_en": "Confirm password",
+ "loc_kz": "Парольді растаңыз",
+ "loc_ru": "Подтвердите пароль"
+}

@@ -1,0 +1,275 @@
+{
+ ".pattern": "/root/.patterns/powerfactory_config",
+ "mapping": {
+  "fp_path_mapping": {
+   "\\\\": "/",
+   "^Equipment Type Library/(?<TYPE>[\\w\\W]*/)": "/root/FP/catalogs/equipment_types_<TYPE>/content",
+   "^Grid": "/root/FP/PROJECT"
+  },
+  "in": {
+   "/root/FP/prototypes/auto-transformer-2w2t/fields": {
+    "ElmTr2": {}
+   },
+   "/root/FP/prototypes/auto-transformer-3w3t/fields": {
+    "ElmTr3": {}
+   },
+   "/root/FP/prototypes/bus terminal/fields": {
+    "ElmTerm": {}
+   },
+   "/root/FP/prototypes/circuit_breaker/fields": {
+    "ElmCoup": {}
+   },
+   "/root/FP/prototypes/external_grid/fields": {
+    "ElmXnet": {}
+   },
+   "/root/FP/prototypes/generator/fields": {
+    "ElmSym": {}
+   },
+   "/root/FP/prototypes/isolator/fields": {
+    "ElmCoup": {}
+   },
+   "/root/FP/prototypes/line terminal/fields": {
+    "ElmTerm": {}
+   },
+   "/root/FP/prototypes/line/fields": {
+    "ElmLne": {}
+   },
+   "/root/FP/prototypes/line_branch/fields": {
+    "ElmBranch": {}
+   },
+   "/root/FP/prototypes/linesec/fields": {
+    "ElmLnesec": {}
+   },
+   "/root/FP/prototypes/load/fields": {
+    "ElmLod": {}
+   },
+   "/root/FP/prototypes/reactor/fields": {
+    "ElmShnt": {}
+   },
+   "/root/FP/prototypes/substation/fields": {
+    "ElmSite": {}
+   },
+   "/root/FP/prototypes/terminal/fields": {
+    "ElmTerm": {}
+   },
+   "/root/FP/prototypes/transformer-2w2t/fields": {
+    "ElmTr2": {}
+   },
+   "/root/FP/prototypes/transformer-3w3t/fields": {
+    "ElmTr3": {}
+   },
+   "/root/FP/prototypes/voltage class/fields": {
+    "ElmSubstat": {}
+   }
+  },
+  "out": {
+   "/root/FP/prototypes/auto-transformer-2w2t/fields": {
+    "ElmTr2": {
+     "$path": {
+      "links": {
+       "bushv": "pole_i",
+       "buslv": "pole_j"
+      },
+      "params": {
+       "nntap": "pf_nntap",
+       "outserv": "pf_outserv"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/auto-transformer-3w3t/fields": {
+    "ElmTr3": {
+     "$path": {
+      "links": {
+       "bushv": "pole_i",
+       "buslv": "pole_j",
+       "busmv": "pole_k"
+      },
+      "params": {
+       "n3tap_h": "pf_n3tap_h",
+       "n3tap_l": "pf_n3tap_l",
+       "n3tap_m": "pf_n3tap_m",
+       "outserv": "pf_outserv"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/bus terminal/fields": {
+    "ElmTerm": {
+     "$path": {
+      "params": {
+       "outserv": "pf_outserv"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/circuit_breaker/fields": {
+    "ElmCoup": {
+     "$path": {
+      "links": {
+       "bus1": "pole_i",
+       "bus2": "pole_j"
+      },
+      "params": {
+       "on_off": "pf_on_off"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/external_grid/fields": {
+    "ElmXnet": {
+     "$path": {
+      "links": {
+       "bus1": "pole_i"
+      },
+      "params": {
+       "outserv": "pf_outserv",
+       "usetp": "pf_usetp"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/generator/fields": {
+    "ElmSym": {
+     "$path": {
+      "links": {
+       "bus1": "pole_i"
+      },
+      "params": {
+       "outserv": "pf_outserv",
+       "pgini": "pf_pgini",
+       "qgini": "pf_qgini"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/isolator/fields": {
+    "ElmCoup": {
+     "$path": {
+      "links": {
+       "bus1": "pole_i",
+       "bus2": "pole_j"
+      },
+      "params": {
+       "on_off": "pf_on_off"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/line terminal/fields": {
+    "ElmTerm": {
+     "$path": {
+      "params": {
+       "outserv": "pf_outserv"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/line/fields": {
+    "ElmLne": {
+     "$path": {
+      "links": {
+       "bus1": "pole_i",
+       "bus2": "pole_j"
+      },
+      "params": {
+       "outserv": "pf_outserv"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/line_branch/fields": {
+    "ElmBranch": {
+     "$path": {}
+    }
+   },
+   "/root/FP/prototypes/linesec/fields": {
+    "ElmLnesec": {
+     "$path": {}
+    }
+   },
+   "/root/FP/prototypes/load/fields": {
+    "ElmLod": {
+     "$path": {
+      "links": {
+       "bus1": "pole_i"
+      },
+      "params": {
+       "outserv": "pf_outserv",
+       "plini": "pf_plini",
+       "qlini": "pf_qlini"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/reactor/fields": {
+    "ElmShnt": {
+     "$path": {
+      "links": {
+       "bus1": "pole_i"
+      },
+      "params": {
+       "ncapa": "pf_ncapa",
+       "outserv": "pf_outserv"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/substation/fields": {
+    "ElmSite": {
+     "$path": {}
+    }
+   },
+   "/root/FP/prototypes/terminal/fields": {
+    "ElmTerm": {
+     "$path": {
+      "params": {
+       "outserv": "pf_outserv"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/transformer-2w2t/fields": {
+    "ElmTr2": {
+     "$path": {
+      "links": {
+       "bushv": "pole_i",
+       "buslv": "pole_j"
+      },
+      "params": {
+       "nntap": "pf_nntap",
+       "outserv": "pf_outserv"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/transformer-3w3t/fields": {
+    "ElmTr3": {
+     "$path": {
+      "links": {
+       "bushv": "pole_i",
+       "buslv": "pole_j",
+       "busmv": "pole_k"
+      },
+      "params": {
+       "n3tap_h": "pf_n3tap_h",
+       "n3tap_l": "pf_n3tap_l",
+       "n3tap_m": "pf_n3tap_m",
+       "outserv": "pf_outserv"
+      }
+     }
+    }
+   },
+   "/root/FP/prototypes/voltage class/fields": {
+    "ElmSubstat": {
+     "$path": {}
+    }
+   }
+  },
+  "pf_path_mapping": {
+   "^/root/FP/PROJECT/(?<COUNTRY>[\\w-_]*)/(?<REGION>[\\w-_ ]*)/(?<SUBSTATION>[\\w-_ ]*)/(?<VCLASS>[\\w-_ ]*)/": "Grid\\\\<COUNTRY>\\\\<REGION>\\\\<SUBSTATION>\\\\<VCLASS>\\\\",
+   "^/root/FP/PROJECT/(?<COUNTRY>[\\w-_]*)/(?<REGION>[\\w-_]*)/@lines/": "Grid\\\\<COUNTRY>\\\\<REGION>\\\\@lines\\\\",
+   "^/root/FP/catalogs/equipment_types_(?<TYPE>[\\w\\W]*)/content/": "Equipment Type Library\\\\<TYPE>\\\\"
+  }
+ }
+}

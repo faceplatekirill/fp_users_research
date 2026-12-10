@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Converts a number to the format y m d h min",
+ "loc_en": "Converts a number to the format y m d h min",
+ "loc_kz": "Санды y m d h min форматына түрлендіреді",
+ "loc_ru": "Преобразует число в формат y m d h min"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "cannot_fetch_data",
+ "loc_en": "Can not fetch data",
+ "loc_kz": "Деректерді алу мүмкін емес",
+ "loc_ru": "Не удалось получить данные"
+}

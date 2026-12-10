@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Ошибка закгрузки параметров привязки",
+ "loc_en": "Error loading binding parameters",
+ "loc_kz": "Байланыстыру параметрлерін жүктеу қатесі",
+ "loc_ru": "Ошибка закгрузки параметров привязки"
+}

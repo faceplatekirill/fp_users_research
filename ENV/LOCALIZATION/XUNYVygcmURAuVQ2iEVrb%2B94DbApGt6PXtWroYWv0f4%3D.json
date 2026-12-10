@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "invalid_credentials",
+ "loc_en": "Invalid credentials",
+ "loc_kz": "Дұрыс емес деректер",
+ "loc_ru": "Некорректные данные"
+}

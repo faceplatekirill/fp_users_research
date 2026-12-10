@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "downLostTime",
+ "loc_en": "Down Lost Time",
+ "loc_kz": "уақытша тоқтап тұру уақыты бойынша шығындар",
+ "loc_ru": "Потери по простою во времени"
+}

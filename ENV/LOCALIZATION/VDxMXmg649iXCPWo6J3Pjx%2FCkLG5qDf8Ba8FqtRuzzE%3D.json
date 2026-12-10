@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "users_will_receive",
+ "loc_en": "User(s) who will receive report",
+ "loc_kz": "Есепті алатын пайдаланушылар",
+ "loc_ru": "Пользователи, которые получат отчет"
+}

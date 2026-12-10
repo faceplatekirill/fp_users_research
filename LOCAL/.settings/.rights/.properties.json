@@ -1,0 +1,20 @@
+{
+ "/root/FP/PROJECT/123": {
+  ".readgroups": [
+   "/root/.usergroups/monitor"
+  ],
+  ".writegroups": []
+ },
+ "/root/FP/PROJECT/234": {
+  ".readgroups": [
+   "/root/.usergroups/monitor"
+  ],
+  ".writegroups": []
+ },
+ "/root/FP/PROJECT/345": {
+  ".readgroups": [
+   "/root/.usergroups/monitor"
+  ],
+  ".writegroups": []
+ }
+}

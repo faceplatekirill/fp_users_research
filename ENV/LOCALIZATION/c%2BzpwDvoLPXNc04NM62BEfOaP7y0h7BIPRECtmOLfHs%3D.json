@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "startup_time",
+ "loc_en": "Startup",
+ "loc_kz": "Старт",
+ "loc_ru": "Время на запуск"
+}

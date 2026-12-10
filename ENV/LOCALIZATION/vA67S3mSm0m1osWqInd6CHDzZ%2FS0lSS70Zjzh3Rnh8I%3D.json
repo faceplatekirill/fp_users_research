@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Температура плотномера",
+ "loc_en": "Sensor temperature",
+ "loc_kz": "Тығыздық өлшегіштің температурасы",
+ "loc_ru": "Температура плотномера"
+}

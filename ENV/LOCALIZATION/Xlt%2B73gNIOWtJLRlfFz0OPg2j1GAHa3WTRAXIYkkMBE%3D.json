@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "plannedStopLostTime",
+ "loc_en": "Planned Stop Lost Time",
+ "loc_kz": "Жоспарланған тоқтап туру шығындары",
+ "loc_ru": "Запланированные потери на перерывы"
+}

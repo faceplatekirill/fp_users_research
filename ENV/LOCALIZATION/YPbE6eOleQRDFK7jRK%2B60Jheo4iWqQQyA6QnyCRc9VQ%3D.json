@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Выберите один или несколько строк по настройкам которых будут созданы шаблоны",
+ "loc_en": "Select one or several lines according to the settings of which patterns will be created",
+ "loc_kz": "Шаблондар жасалатын параметрлер бойынша бір немесе бірнеше жолды таңдаңыз",
+ "loc_ru": "Выберите один или несколько строк по настройкам которых будут созданы шаблоны"
+}

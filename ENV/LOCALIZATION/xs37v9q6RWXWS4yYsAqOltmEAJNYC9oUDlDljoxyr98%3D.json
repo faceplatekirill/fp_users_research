@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Имеются ссылки на несуществующие объекты",
+ "loc_en": "Invalid bindings detected",
+ "loc_kz": "Жоқ объектілерге сілтемелер бар",
+ "loc_ru": "Имеются ссылки на несуществующие объекты"
+}

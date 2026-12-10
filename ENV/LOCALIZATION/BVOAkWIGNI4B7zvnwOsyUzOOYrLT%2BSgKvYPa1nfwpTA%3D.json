@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "success_default_filter",
+ "loc_en": "Successfully added default filter",
+ "loc_kz": "Сүзгілер сәтті қосылды",
+ "loc_ru": "Фильтры успешно добавлены"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "schedule_create_validate_title",
+ "loc_en": "Are you sure to create schedule?",
+ "loc_kz": "Кесте құруға сенімдісіз бе?",
+ "loc_ru": "Вы уверены, что хотите создать расписание?"
+}

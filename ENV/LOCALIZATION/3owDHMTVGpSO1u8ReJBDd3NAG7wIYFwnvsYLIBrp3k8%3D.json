@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "goodCount",
+ "loc_en": "goodCount",
+ "loc_kz": "Таза сома",
+ "loc_ru": "Чистое кол-во"
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "User or personal trends folder changed. Refresh and retry.",
+ "loc_en": "User or personal trends folder changed. Refresh and retry.",
+ "loc_kz": "Пайдаланушы немесе оның жеке трендтер қалтасы өзгерді. Тізімді жаңартып, әрекетті қайталаңыз.",
+ "loc_ru": "Пользователь или его личная папка трендов изменились. Обновите список и повторите попытку."
+}

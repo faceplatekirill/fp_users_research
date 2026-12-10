@@ -1,0 +1,22 @@
+{
+ ".pattern": "/root/.patterns/powerfactory_config",
+ "mapping": {
+  "fp_path_mapping": {
+   "\\\\": "/",
+   "^Equipment Type Library/(?<TYPE>[\\w\\W]*/)": "/root/FP/catalogs/equipment_types_<TYPE>/content",
+   "^Grid": "/root/FP/PROJECT"
+  },
+  "out": {
+   "/root/FP/catalogs/DTS_scenarios/fields": {
+    "scenario": {
+     "events": "pf_events"
+    }
+   }
+  },
+  "pf_path_mapping": {
+   "^/root/FP/PROJECT/(?<COUNTRY>[\\w-_]*)/(?<REGION>[\\w-_ ]*)/(?<SUBSTATION>[\\w-_ ]*)/(?<VCLASS>[\\w-_ ]*)/": "Grid\\\\<COUNTRY>\\\\<REGION>\\\\<SUBSTATION>\\\\<VCLASS>\\\\",
+   "^/root/FP/PROJECT/(?<COUNTRY>[\\w-_]*)/(?<REGION>[\\w-_]*)/@lines/": "Grid\\\\<COUNTRY>\\\\<REGION>\\\\@lines\\\\",
+   "^/root/FP/catalogs/equipment_types_(?<TYPE>[\\w\\W]*)/content/": "Equipment Type Library\\\\<TYPE>\\\\"
+  }
+ }
+}

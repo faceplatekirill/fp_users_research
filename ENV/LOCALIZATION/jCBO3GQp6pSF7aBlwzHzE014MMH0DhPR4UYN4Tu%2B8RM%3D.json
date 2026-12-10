@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "availabilityLostTime",
+ "loc_en": "Availability Lost Time",
+ "loc_kz": "Уақыт бойынша қол жетімділіктің жоғалуы",
+ "loc_ru": "Потеря доступности по времени"
+}

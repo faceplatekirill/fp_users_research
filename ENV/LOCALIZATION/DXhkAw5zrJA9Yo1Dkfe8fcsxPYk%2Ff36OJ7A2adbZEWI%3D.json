@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Set the cycle time within which the process data is transferred. Represents a short period of time sufficient for the analysis of the process.",
+ "loc_en": "Set the cycle time within which the process data is transferred. Represents a short period of time sufficient for the analysis of the process.",
+ "loc_kz": "Қай аралықта процестің деректері жіберіліп отыратын циклдың уақыты енгізіледі. Процесті талдауға жеткілікті қысқа уақыт мерзімін білдіреді.",
+ "loc_ru": "Установите время цикла в пределах которого передаются данные процесса. Представляет собой небольшой отрезок времени, достаточный для анализа процесса."
+}

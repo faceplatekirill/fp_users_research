@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "The expected time to complete one production cycle, including budgetary losses during short shutdowns, slow cycles, deviations.",
+ "loc_en": "The expected time to complete one production cycle, including budgetary losses during short shutdowns, slow cycles, deviations.",
+ "loc_kz": "Өндірістің қысқа мерзімді тоқтауы, баяу циклдар және толық тоқтауы кезіндегі бюджеттік шығындарды есепке алғандағы бір өндірістік циклды аяқтауға қажетті болжамды уақыт.",
+ "loc_ru": "Ожидаемое время для завершения одного производственного цикла, включая в себя бюджетные потери за время непродолжительных остановов, медленных циклов и отклонений."
+}

@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "Set the time required to reach the normal rhythm of production after the start of the line.",
+ "loc_en": "Set the time required to reach the normal rhythm of production after the start of the line.",
+ "loc_kz": "Линияны қосқаннан кейінгі өндірістің қалыпты ритміне жетуге қажетті уақыт.",
+ "loc_ru": "Установите время, необходимое для достижения нормального ритма производства после запуска линии."
+}

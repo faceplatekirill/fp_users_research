@@ -1,0 +1,7 @@
+{
+ ".pattern": "/root/.patterns/localization",
+ "key": "speedLostTime",
+ "loc_en": "Speed Lost Time",
+ "loc_kz": "Өндіріс жылдамдығын жоғалту",
+ "loc_ru": "Потери скорости производства"
+}
