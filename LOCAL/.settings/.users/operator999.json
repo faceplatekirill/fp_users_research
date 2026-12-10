@@ -1,0 +1,10 @@
+{
+ ".pattern": "/root/.patterns/fp_user",
+ "email": null,
+ "localization": "loc_ru",
+ "memory_limit": null,
+ "phone": null,
+ "usergroups": [
+  "/root/.usergroups/operators"
+ ]
+}
