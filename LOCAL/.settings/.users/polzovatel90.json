@@ -1,6 +1,10 @@
 {
  ".pattern": "/root/.patterns/fp_user",
  "email": null,
+ "fav_screens": [
+  "/root/FP/PROJECT/123",
+  "/root/FP/PROJECT/234/check"
+ ],
  "localization": null,
  "memory_limit": null,
  "phone": null,
