@@ -1,19 +1,22 @@
 {
  "/root/FP/PROJECT/123": {
   ".readgroups": [
-   "/root/.usergroups/monitor"
+   "/root/.usergroups/monitor",
+   "/root/.users/operator999"
   ],
   ".writegroups": []
  },
  "/root/FP/PROJECT/234": {
   ".readgroups": [
-   "/root/.usergroups/monitor"
+   "/root/.usergroups/monitor",
+   "/root/.users/operator999"
   ],
   ".writegroups": []
  },
  "/root/FP/PROJECT/345": {
   ".readgroups": [
-   "/root/.usergroups/monitor"
+   "/root/.usergroups/monitor",
+   "/root/.users/operator999"
   ],
   ".writegroups": []
  }
